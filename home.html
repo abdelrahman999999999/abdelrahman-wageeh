@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style1.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="container">
+    <a class="photo">
+      <img class="p1" src="./img/Cream and Brown Minimalist Furniture Logo.png" alt="Bootstrap" width="70" height="70"> </a>
+  </div>
+</nav>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<body class="bg-light">
+
+  <div class="form-check form-switch dark-toggle-container">
+    <input class="form-check-input" type="checkbox" role="switch" id="darkSwitch" onclick="toggleDarkMode()">
+    <label class="im22 form-check-label " for="darkSwitch"> Dark Mode </label>
+  </div>
+
+<div class="w-50 mx-auto py-5 child">
+        <h1 class="mb-5">Product mangament system <i class="fa-brands fa-product-hunt"></i>
+</h1>
+
+        <div class="form-group mb-3">
+            
+            <label for="ProductName " class="mb-3 fw-bolder fs-5">Product Name</label> 
+            <input type="text" id="ProductName" onkeyup="validationProductName()"  class=" form-control">
+            <p class="text-danger d-none" id="nameError">invaild ProductName hint (Start with a Capital letter from 4 to 8 letters )</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductPrice" class="mb-3 fw-bolder fs-5">ProductPrice</label>
+            <input type="number" id="ProductPrice" onkeyup="validationProductPrice()" class=" form-control">
+            <p class="text-danger d-none" id="priceError">invaild ProductPrice</p>
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductCate" class="mb-3 fw-bolder fs-5">Product Category</label>
+            <input type="text" id="ProductCate" class=" form-control">
+        </div>
+        <div class="form-group mb-3">
+            <label for="ProductDesc" class="mb-3 fw-bolder fs-5">Product Description</label>
+            <input type="text" id="ProductDesc" class=" form-control">
+        </div>
+        <button type="submit" id="mainBtn" onclick="addProduct()" class=" btn btn-outline-danger " >AddProduct</button>
+
+    </div>
+
+    <div class="w-50 mx-auto mb-5">
+      <label for="Search">Search</label>
+      <input type="search" oninput="searchProduct(this.value)" id="Search" class="form-control">
+    </div>
+<div class="w-50 mx-auto">
+    <table class="table">
+        <thead>
+            <th>index</th>
+            <th>ProductName</th>
+            <th>ProductPrice</th>
+            <th>ProductCate</th>
+            <th>ProductDesc</th>
+            <th>Update</th>
+            <th>Delete</th>
+
+        </thead>
+        <tbody id="Tbody">
+           
+        </tbody>
+    </table>
+</div>
+
+    
+
+
+
+
+<footer>
+  <div class="footer text-center mt-5"> 
+        <div class="w-100">
+            <h1> Modern Furniture </h1>
+            
+        </div>
+
+  </div>
+</footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>

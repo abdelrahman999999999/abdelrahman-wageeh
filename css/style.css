@@ -1,0 +1,36 @@
+ body{ 
+    background-color: rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    
+
+
+
+ }
+ .im{ 
+    border-radius: 60px;
+    width: 100%;
+    height: 80vh;
+}
+.container{ 
+}
+.tx1{ 
+    color: aliceblue;
+    text-align: center;
+}
+ .tx2{ 
+    color: black;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+
+ .tx{ 
+    color: rgb(93, 67, 6);
+ }
+ 
+.btn{ 
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+
+
+
